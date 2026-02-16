@@ -1,0 +1,33 @@
+sources:
+  twitter:
+    - name: Andrej Karpathy
+      handle: karpathy
+      priority: high
+    - name: Sam Altman
+      handle: sama
+    - name: Jim Fan
+      handle: DrJimFan
+    - name: Yann LeCun
+      handle: ylecun
+    - name: Greg Brockman
+      handle: gaborbrockman
+
+  youtube:
+    - name: Two Minute Papers
+      handle: UCbfYPyITQ-7l4upoX8nvctg
+      priority: high
+    - name: AI Explained
+      handle: UCNJ1Ymd5yFuUPtn21xtRZQ
+
+  bilibili:
+    - name: 稚晖君
+      handle: "20259914"
+    - name: 林亦LYi
+      handle: "504014876"
+
+settings:
+  qualityThreshold: 40
+  maxItemsPerSource: 20
+  synthesisModel: claude-sonnet-4-5-20250929
+  filterModel: claude-sonnet-4-5-20250929
+  outputDir: ./output

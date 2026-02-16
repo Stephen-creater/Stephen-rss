@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+data/seen.json
+data/debug-*.txt
+output/*.md
+*.log
